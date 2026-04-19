@@ -1,0 +1,90 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/my_backup/VERIFICTION_COURSE/LABs_Assignment/Structure_Hierarchy
+T_opt
+!s110 1776581670
+VUniJ;K37cgXdage=GaUAg1
+04 10 4 work tb_traffic fast 0
+=1-040e3c98c720-69e47c25-311-5cfc
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vclock_divider
+Z2 !s110 1776581668
+!i10b 1
+!s100 0?Pbca=QkFIzVEPjjXaKZ3
+I6W@RWM=1@Rn[58nOb`<N11
+Z3 dC:/my_backup/Chipiones/Light_Traffic
+w1776579564
+8Clock_Divider.v
+FClock_Divider.v
+!i122 3
+L0 1 23
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1776581667.000000
+Z7 !s107 tb_Traffic.v|Clock_Divider.v|Traffic_Light_controller.v|
+Z8 !s90 -reportprogress|300|Traffic_Light_controller.v|Clock_Divider.v|tb_Traffic.v|
+!i113 0
+Z9 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vtb_traffic
+R2
+!i10b 1
+!s100 eU6[FnmP3nM8V?X>K6S<b0
+Im]Y?F^[OcnPW][M>FYbH82
+R3
+w1776581640
+8tb_Traffic.v
+Ftb_Traffic.v
+!i122 3
+L0 1 25
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+vTraffic_light_controller
+R2
+!i10b 1
+!s100 V_k@:IXTDoc7DkEK:`jQ70
+IH[>HV<S_QLRM=[BhHc^b;2
+R3
+w1776580265
+8Traffic_Light_controller.v
+FTraffic_Light_controller.v
+!i122 3
+L0 1 152
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+n@traffic_light_controller
